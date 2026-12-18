@@ -1,0 +1,154 @@
+- year: 2026
+  event: ACDC Final
+  team: Team SHASHASHAK
+  overview: 대학부 · 과기정통부가 주최하는 AI 해킹방어대회 본선.
+  result: 6위
+  featured: true
+- year: 2026
+  event: HITCON CTF
+  team: Team SHASHASHAK
+  overview: 웹·암호·리버싱 등 다양한 분야를 겨루는 48시간 온라인 CTF.
+  result: 22위
+  featured: true
+- year: 2026
+  event: KISIA Final
+  team: Team 도어락
+  overview: 한국정보보호산업협회가 운영하는 CTF 방식의 보안 경진대회.
+  result: 18위
+  featured: true
+- year: 2026
+  event: DEF CON 34 Final
+  team: Team Jinddabi's
+  overview: DEF CON 현장에서 세계 각국 팀과 해킹 실력을 겨루는 국제 대회.
+  result: 7위
+  featured: true
+- year: 2026
+  event: Sekai CTF
+  team: Team Jinddabi's
+  overview: Project Sekai가 개최하는 다양한 분야의 온라인 CTF.
+  result: 7위
+  featured: true
+- year: 2026
+  event: 대구·경북 사이버공격 방어대회 Final
+  team: Team 샤갈의 마을은 회기에 있다
+  overview: 일반 부문 · 대구·경북 사이버보안 심포지엄과 함께 진행된 보안 대회 본선.
+  result: 15위
+  featured: true
+- year: 2026
+  event: SCTF
+  team: Team dda_com
+  overview: Syclover가 개최하는 XCTF 국제 리그 연계 온라인 보안 대회.
+  result: 1위
+  featured: true
+- year: 2026
+  event: HyperSonic CTF
+  team: Team SHA
+  overview: HyperSonic 팀이 출제·운영하는 클럽 단위 보안 대회.
+  result: 5위
+  featured: true
+- year: 2026
+  event: ACTF
+  team: Team dda_com
+  overview: Zhejiang University AAA 팀이 개최하는 XCTF 국제 리그 연계 대회.
+  result: 1위
+  featured: true
+- year: 2026
+  event: DiceCTF qual
+  team: Team dda.com
+  overview: DiceGang이 개최하는 국제 CTF의 온라인 예선.
+  result: 5위
+  featured: true
+- year: 2026
+  event: BITS CTF
+  team: Team 따따
+  overview: 인도 BITS Pilani의 BITSkrieg가 개최하는 온라인 CTF.
+  result: 1위
+  featured: true
+- year: 2025
+  event: Black Hat MEA Final
+  team: Team Lunar
+  overview: 사우디아라비아 Black Hat MEA 현장에서 진행되는 국제 CTF 결선.
+  result: 본선 참가
+  featured: true
+- year: 2024
+  event: UOSPC
+  team: ''
+  overview: 알고리즘 문제 해결 능력을 겨루는 서울시립대학교 프로그래밍 경진대회.
+  result: 장려상
+  featured: true
+- year: 2026
+  event: Nite CTF
+  result: 11위
+  featured: false
+- year: 2026
+  event: Glacier CTF
+  result: 13위
+  featured: false
+- year: 2026
+  event: Black Hat MEA qual
+  result: 40위
+  featured: false
+- year: 2026
+  event: bi0s CTF
+  result: 17위
+  featured: false
+- year: 2026
+  event: Layer7 CTF · 일반부
+  result: 10위
+  featured: false
+- year: 2026
+  event: 제2회 영남사이버공격방어대회
+  result: 11위
+  featured: false
+- year: 2026
+  event: HSPACE Space War · WEB
+  result: 5위
+  featured: false
+- year: 2026
+  event: ASIS CTF qual
+  result: 16위
+  featured: false
+- year: 2026
+  event: CCE qual
+  result: 21위
+  featured: false
+- year: 2026
+  event: 'Dreamhack CTF S8 Round #5 · All-Round'
+  result: 15위
+  featured: false
+- year: 2026
+  event: Midnight Sun CTF qual
+  result: 11위
+  featured: false
+- year: 2026
+  event: HackTheon qual
+  result: 38위
+  featured: false
+- year: 2026
+  event: 'Dreamhack CTF S8 Round #3 · Rev'
+  result: 28위
+  featured: false
+- year: 2026
+  event: HSPACE Space War · AI
+  result: 23위
+  featured: false
+- year: 2026
+  event: CODEGATE qual
+  result: 13위
+  featured: false
+- year: 2026
+  event: 제5회 HCTF
+  result: 35위
+  featured: false
+- year: 2026
+  event: INC0GNITO FESTIVAL CTF qual
+  result: 38위
+  featured: false
+- year: 2025
+  event: HolyShield 2025
+  result: 참가
+  featured: false
+- year: 2025
+  event: SecureXchallenge
+  result: 참가
+  featured: false
