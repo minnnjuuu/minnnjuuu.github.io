@@ -1,20 +1,26 @@
 # minnnjuuu portfolio
 
-Figma의 노트 디자인을 HTML, CSS, 바닐라 JavaScript로 구현한 포트폴리오입니다. 현재 사이트는 `main`과 `ver2` 브랜치에서 관리하며, 기존 버전은 `ver1` 브랜치에 보존합니다.
+Figma의 노트 디자인을 바탕으로 만든 Jekyll 포트폴리오와 기술 기록 아카이브입니다.
 
 ## 실행
 
-별도의 빌드나 의존성 설치 없이 `index.html`을 브라우저에서 열 수 있습니다. 로컬 서버를 사용하려면 프로젝트 폴더에서 실행하세요.
+Ruby와 Bundler를 설치한 뒤 프로젝트 폴더에서 실행하세요.
 
 ```bash
-python3 -m http.server 8000
+bundle install
+bundle exec jekyll serve
 ```
 
-브라우저에서 `http://localhost:8000`으로 접속합니다. 폰트는 Google Fonts에서 불러옵니다.
+브라우저에서 `http://localhost:4000`으로 접속합니다. 하위 경로에 배포할 때는 `_config.yml`의 `baseurl`을 설정하세요.
 
 ## 구성
 
-- `index.html`: 페이지와 섹션 구조
-- `css/style.css`: 노트 테마와 반응형 레이아웃
-- `js/script.js`: 프로젝트, 연도별 이야기, 대회 기록과 화면 인터랙션
-- `img/ver2/`: Figma 디자인의 로고와 장식 리소스
+- `index.html`: 포트폴리오 본문
+- `notes/index.html`: Field Log 아카이브
+- `_posts/`: 아카이브에 표시할 Jekyll 글과 본문. 새 글은 `YYYY-MM-DD-2.md`, `YYYY-MM-DD-3.md`처럼 번호를 올려 저장하면 `/notes/2/`, `/notes/3/` 주소가 됩니다.
+- `_layouts/`: 공통 및 글 상세 레이아웃
+- `css/style.css`, `js/`, `img/ver2/`: 스타일, 인터랙션과 디자인 리소스
+
+글 본문의 `##`과 `###` 제목은 번호와 목차가 자동으로 생성됩니다. 이미지의 대체 텍스트는 단독 이미지 아래에 캡션으로 표시됩니다. `writeup` 머리말을 넣으면 기록 카드가 표시됩니다.
+
+방문 통계는 `_config.yml`의 GoatCounter 사이트를 사용합니다. GoatCounter 사이트 설정에서 방문자 카운터 공개를 켜야 표시됩니다. TODAY는 GoatCounter 공개 카운터의 UTC 날짜 기준이며, 수치는 최대 4시간 캐시될 수 있습니다.

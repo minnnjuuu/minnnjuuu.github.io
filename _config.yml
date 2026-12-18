@@ -1,0 +1,8 @@
+title: minnnjuuu's Field Notes
+baseurl: ""
+permalink: /notes/:slug/
+goatcounter: minnnjuuu
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
