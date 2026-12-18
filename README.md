@@ -19,6 +19,7 @@ bundle exec jekyll serve
 - `notes/index.html`: Field Log 아카이브
 - `_posts/`: 아카이브에 표시할 Jekyll 글과 본문. 새 글은 `YYYY-MM-DD-2.md`, `YYYY-MM-DD-3.md`처럼 번호를 올려 저장하면 `/notes/2/`, `/notes/3/` 주소가 됩니다.
 - `_layouts/`: 공통 및 글 상세 레이아웃
+- `_data/tmi.yml`, `_data/competitions.yml`: 연도별 TMI와 대회 기록
 - `css/style.css`, `js/`, `img/ver2/`: 스타일, 인터랙션과 디자인 리소스
 
 글 본문의 `##`과 `###` 제목은 번호와 목차가 자동으로 생성됩니다. 이미지의 대체 텍스트는 단독 이미지 아래에 캡션으로 표시됩니다. `writeup` 머리말을 넣으면 기록 카드가 표시됩니다.
